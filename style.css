@@ -1,0 +1,71 @@
+/* Page-wide settings */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ccffcc; /* light green background */
+    background-image: url("https://www.transparenttextures.com/patterns/green-dust-and-scratches.png");
+    background-repeat: repeat;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    cursor: url("https://cur.cursors-4u.net/sports/spo-5/spo450.cur"), auto;
+}
+
+/* Headings */
+h1 {
+    font-size: 48px;
+    color: gold;
+    text-shadow: 2px 2px 8px black;
+}
+
+h2 {
+    font-size: 32px;
+    color: #004d00;
+    text-shadow: 1px 1px 5px white;
+}
+
+/* Section boxes */
+.section-box {
+    background: rgba(255, 255, 255, 0.8);
+    border: 3px solid green;
+    border-radius: 10px;
+    margin: 40px auto;
+    padding: 20px;
+    max-width: 900px;
+    box-shadow: 0 0 15px #003300;
+}
+
+/* Lists */
+ul, ol {
+    text-align: left;
+    margin-left: 20%;
+    margin-right: 20%;
+    font-size: 18px;
+}
+
+/* Table styling */
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 70%;
+    background: white;
+    box-shadow: 0 0 10px gray;
+}
+
+th, td {
+    border: 2px solid green;
+    padding: 10px;
+    font-size: 18px;
+}
+
+th {
+    background-color: #ccffcc;
+}
+
+/* Image rows */
+.image-row img, .gif-row img {
+    width: 200px;
+    margin: 10px;
+    border: 3px solid #006600;
+    box-shadow: 0 0 10px #003300;
+    border-radius: 10px;
+}
